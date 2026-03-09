@@ -1,0 +1,15 @@
+{
+  "extends": "./packages/config/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@ai-cms-builder/ui": ["./packages/ui/src"],
+      "@ai-cms-builder/cms-generator": ["./packages/cms-generator/src"],
+      "@ai-cms-builder/ai-engine": ["./packages/ai-engine/src"],
+      "@ai-cms-builder/code-generator": ["./packages/code-generator/src"],
+      "@ai-cms-builder/config": ["./packages/config"]
+    }
+  },
+  "include": ["apps/**/*", "packages/**/*"],
+  "exclude": ["node_modules", "dist", ".next", ".turbo"]
+}
